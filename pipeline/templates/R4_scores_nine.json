@@ -1,0 +1,30 @@
+{
+ "model": "claude-sonnet-5-5",
+ "max_tokens": 16000,
+ "messages": [
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "image",
+     "source": {
+      "type": "base64",
+      "media_type": "image/png",
+      "data": "<base64 of the field_png file, left out>"
+     }
+    },
+    {
+     "type": "text",
+     "text": "<the blocks of the item's evidence file, in file order, left out>"
+    },
+    {
+     "type": "text",
+     "text": "The image is one H&E stained image of colorectal tissue, 224 by 224 pixels. Which one of these classes covers most of the image: ADI (adipose), BACK (background), DEB (debris), LYM (lymphocytes), MUC (mucus), MUS (smooth muscle), NORM (normal colon mucosa), STR (stroma), TUM (tumour epithelium)?\n\nEnd your reply with one JSON object and nothing after it:\n{\"class\": one of \"ADI\", \"BACK\", \"DEB\", \"LYM\", \"MUC\", \"MUS\", \"NORM\", \"STR\", \"TUM\", \"reason\": at most 40 words}\nThis is a research test of tissue reading, not a diagnosis."
+    }
+   ]
+  }
+ ],
+ "output_config": {
+  "effort": "medium"
+ }
+}

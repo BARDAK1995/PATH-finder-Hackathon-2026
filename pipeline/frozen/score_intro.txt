@@ -1,0 +1,1 @@
+Three frozen tile classifiers scored the first image in this message over nine classes: CONCH, MUSK and a supervised head. Supervised head: a logistic regression on both models' image features, trained on 7,180 expert-labelled tiles of a related colorectal dataset. The scores are classifier outputs, not calibrated probabilities.

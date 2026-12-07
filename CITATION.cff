@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "PATH-finder: tile triage for colorectal H&E"
+type: software
+authors:
+  - name: "The PATH-finder authors"
+version: "2026-12-07"
+date-released: 2026-12-07
+license:
+  - MIT
+  - CC-BY-4.0
+url: "https://bardak1995.github.io/pathfinder-demo/"
+repository-code: "https://github.com/BARDAK1995/PATH-finder-Hackathon-2026"
+abstract: "Research code and records for PATH-finder, a tile triage pipeline for colorectal H&E images, made for the 2026 Ashby Prize hackathon. It is not a medical device. The code is under the MIT License. The text, the figures and the team's records and prompts are under CC BY 4.0, subject to the third-party terms in NOTICE.md. The finals material in presentation/ is not licensed for reuse."

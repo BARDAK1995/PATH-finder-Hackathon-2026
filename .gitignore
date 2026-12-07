@@ -1,0 +1,6 @@
+*.pem
+*.key
+.pathfinder/
+anthropic_api_key
+__pycache__/
+*.pyc
