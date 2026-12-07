@@ -2,7 +2,7 @@
 
 The files listed below are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
 
-Copyright (c) 2026 The PATH-finder authors.
+Copyright (c) 2026 Asif Ali, Emine Senkardesler, Kavya Puranam and Mert Senkardesler.
 
 The full license text is at [creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode).
 

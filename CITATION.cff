@@ -3,7 +3,14 @@ message: "If you use this repository, please cite it as below."
 title: "PATH-finder: tile triage for colorectal H&E"
 type: software
 authors:
-  - name: "The PATH-finder authors"
+  - given-names: "Asif"
+    family-names: "Ali"
+  - given-names: "Emine"
+    family-names: "Senkardesler"
+  - given-names: "Kavya"
+    family-names: "Puranam"
+  - given-names: "Mert"
+    family-names: "Senkardesler"
 version: "2026-12-07"
 date-released: 2026-12-07
 license:

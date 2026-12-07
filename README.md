@@ -277,7 +277,12 @@ The three files are not licensed for reuse (see [Licenses](#licenses)).
 
 ## Credits
 
-PATH-finder was built by the PATH-finder team for the 2026 Ashby Prize hackathon.
+PATH-finder was built for the 2026 Ashby Prize hackathon by four PhD students:
+
+- Asif Ali, Crop Sciences
+- Emine Senkardesler, Informatics
+- Kavya Puranam, Informatics
+- Mert Senkardesler, Aerospace Engineering
 
 ![The four members of the PATH-finder team in front of a whiteboard.](presentation/team.jpg)
 
